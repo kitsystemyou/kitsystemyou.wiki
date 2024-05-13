@@ -1,4 +1,3 @@
-Welcome to the kitsystemyou wiki!
 
 ```mermaid
 flowchart TD
